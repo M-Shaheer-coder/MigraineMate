@@ -1,0 +1,27 @@
+.dart_tool/
+.packages
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+firebase_options.dart
+lib/firebase_options.dart
+functions/node_modules/
+.env
+# Widget Preview related
+.widget_preview/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Firebase debug logs
+firebase-debug.log
+*.log
+
+# Private credentials
+*.key
+*.pem
+*.jks
+*.keystore
+android/key.properties
